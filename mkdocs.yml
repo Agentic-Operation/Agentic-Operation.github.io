@@ -1,0 +1,74 @@
+site_name: Agentic Operation
+site_url: https://agentic-operation.github.io
+site_description: >-
+  The enterprise operating model for organizing, governing, executing, measuring
+  and continuously improving work performed by coordinated human and non-human agents.
+repo_url: https://github.com/Agentic-Operation
+repo_name: Agentic-Operation
+copyright: Copyright &copy; 2026 Agentic-Operation — Apache-2.0
+
+theme:
+  name: material
+  palette:
+    # Light-mode first
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - header.autohide
+  icon:
+    repo: fontawesome/brands/github
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Personas:
+      - Spec authors & contributors: personas/spec-authors.md
+      - Operators / admins: personas/operators.md
+      - Consumers & integrators: personas/consumers.md
+      - Evaluators / leadership: personas/evaluators.md
+  - Specs:
+      - The agent triad: specs/triad.md
+      - Spec-443 · Define: specs/spec-443.md
+      - Spec-444 · Onboard: specs/spec-444.md
+      - Spec-445 · Source: specs/spec-445.md
+  - Runtime services: services.md
+  - Docs hub: docs-hub.md
+  - About: about.md
