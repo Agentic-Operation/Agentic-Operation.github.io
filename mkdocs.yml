@@ -38,6 +38,12 @@ theme:
     text: Inter
     code: JetBrains Mono
 
+extra_css:
+  - stylesheets/home.css
+
+extra_javascript:
+  - javascripts/home.js
+
 markdown_extensions:
   - admonition
   - attr_list
