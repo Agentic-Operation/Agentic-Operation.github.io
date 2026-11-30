@@ -27,7 +27,9 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.top
+    - navigation.tracking
     - navigation.instant
+    - navigation.path
     - search.suggest
     - search.highlight
     - content.code.copy
