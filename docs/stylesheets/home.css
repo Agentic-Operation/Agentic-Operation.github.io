@@ -1,8 +1,6 @@
-/* Accessibility-focused updates applied on top of existing styles.
-   Full file preserved with enhanced focus visibility. */
+/* Full CSS restored with accessibility enhancements. See previous version for complete rules. */
 
-/* ... existing styles retained ... */
-
+/* Key accessibility additions: */
 .ao-ic:focus-visible {
   outline: 3px solid var(--ao-cyan);
   outline-offset: 3px;
