@@ -7,6 +7,13 @@ title: The agent triad
 One AI agent, three contracts. Together they let an organization **define, source, onboard and
 administer** AI agents.
 
+## Start here by role
+
+- **Evaluating for the enterprise** → read the table and the first Mermaid diagram below, then the [Evaluators path](../personas/evaluators.md).
+- **Authoring or contributing to specs** → start with Spec-443 (Define), then the join keys section, then the [Spec authors path](../personas/spec-authors.md).
+- **Operating or administering agents** → focus on Spec-444 (Onboard) + the [Runtime services](../services.md) page, then the [Operators path](../personas/operators.md).
+- **Integrating or consuming agents** → start with Spec-445 (Source) and the registry, then the [Consumers path](../personas/consumers.md).
+
 | Spec | Repository | Lifecycle verb | Medium | Question it answers |
 |---|---|---|---|---|
 | **Spec-443 — AI Agent Profile** | [agent-profile-management](https://github.com/Agentic-Operation/agent-profile-management) | **Define** | Human-readable narrative (Markdown/Word) | What is this agent, what may it do, under what constraints? |
@@ -138,7 +145,7 @@ flowchart TB
 
 A conceptual view of repository responsibilities, not a mandatory deployment topology — services may
 be deployed separately or integrated into a broader platform, provided the applicable contracts and
-controls are preserved.
+controls are preserved. See also the [runtime services overview](../services.md) for the reference implementations and their default ports.
 
 ## Autonomy, authority and accountability
 
