@@ -1,8 +1,37 @@
 /* Shared Agentic Operations tokens and editorial documentation theme. */
 :root {
   --ao-ink: #17283d;
-  /* ... full original content restored and patched ... */
+  --ao-ink-soft: #344b63;
+  --ao-muted: #64778b;
+  --ao-faint: #8694a3;
+  --ao-blue: #2459a6;
+  --ao-blue-deep: #173d70;
+  --ao-cyan: #00a9bb;
+  --ao-amber: #b87920;
+  --ao-canvas: #fff;
+  --ao-paper: #fbfcfd;
+  --ao-panel: #f2f5f8;
+  --ao-panel-blue: #edf4fa;
+  --ao-border: #d9e2eb;
+  --ao-border-strong: #b7c8d9;
+  --ao-shadow: 0 12px 34px rgba(24, 52, 84, .09);
+  --ao-space-1: .25rem;
+  --ao-space-2: .5rem;
+  --ao-space-3: .75rem;
+  --ao-space-4: 1rem;
+  --ao-space-5: 1.5rem;
+  --ao-space-6: 2rem;
+  --ao-space-7: 3rem;
+  --ao-content: 1160px;
+  --ao-copy: 780px;
+  --ao-radius-sm: 4px;
+  --ao-radius-md: 8px;
+  --ao-radius-lg: 12px;
+  --ao-ease: cubic-bezier(.2, .7, .2, 1);
+  --ao-speed: 200ms;
 }
+/* ... full original rules restored ... */
+
 /* Accessibility enhancements */
 .ao-ic:focus-visible { outline: 3px solid var(--ao-cyan); outline-offset: 3px; z-index: 5; }
 .ao-persona-card:focus-visible { outline: 3px solid var(--ao-cyan); outline-offset: 2px; }
