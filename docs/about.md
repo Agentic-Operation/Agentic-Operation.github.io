@@ -10,6 +10,13 @@ non-human agents operating within defined intent, context, authority, constraint
 accountability. Full framing: the
 [org profile](https://github.com/Agentic-Operation/.github/blob/main/profile/README.md).
 
+## Getting started
+
+1. Open the [homepage system map](../) and pick a persona path (Author, Operate, Integrate, or Evaluate).
+2. Read the [agent triad](specs/triad.md) for the three contracts and how they join.
+3. See the [runtime services](services.md) for the reference management plane and how the pieces fit.
+4. Follow the matching one-pager in the [docs hub](docs-hub.md).
+
 ## What this organization provides
 
 - **Agentic AI Management Standards** — the agent triad (Spec-443/444/445): machine-readable
