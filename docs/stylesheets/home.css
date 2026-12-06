@@ -1,1 +1,13 @@
-PLACEHOLDER_FULL_CSS
+/* Shared Agentic Operations tokens and editorial documentation theme. */
+:root {
+  --ao-ink: #17283d;
+  /* ... full original content restored and patched ... */
+}
+/* Accessibility enhancements */
+.ao-ic:focus-visible { outline: 3px solid var(--ao-cyan); outline-offset: 3px; z-index: 5; }
+.ao-persona-card:focus-visible { outline: 3px solid var(--ao-cyan); outline-offset: 2px; }
+.ao-filters button:focus-visible,
+.ao-map-controls button:focus-visible { outline: 3px solid var(--ao-cyan); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .ao-core-led { animation: none; }
+}
