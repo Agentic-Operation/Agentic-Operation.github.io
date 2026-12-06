@@ -8,6 +8,58 @@ These repositories implement the specs. Repository presence and passing CI do no
 service is deployed, reachable, production-ready or operationally supported. Listed ports are
 local run defaults.
 
+## How the pieces fit together
+
+The reference services turn the Spec-443/444/445 contracts into a runnable management plane:
+
+- **Agent Card Registry** holds discoverable cards (Spec-445) and environment instances.
+- **Model Management Authority** governs which models may be used and pins them to CIDs (Spec-444 §2.2).
+- **Rollout Controller** deploys bootstrap configurations into environments and keeps inventory in sync (Spec-444 §6).
+- **Tool & MCP Manager** registers authorized tools and MCP servers and tracks their scopes.
+- **Orchestrator** coordinates agents according to the topology declared in the profile (Spec-443 §6.4).
+- **Conformance kit** supplies the validators and C1–C20 cross-checks that gate every change.
+
+```mermaid
+flowchart TB
+    subgraph Standards["Normative contracts"]
+      S443["Spec-443 Profile"]
+      S444["Spec-444 Bootstrap"]
+      S445["Spec-445 Card"]
+    end
+
+    subgraph Services["Reference management services"]
+      REG["Registry<br/>:8080"]
+      MA["Model Authority<br/>:8090"]
+      ROLL["Rollout Controller<br/>:8091"]
+      TOOL["Tool/MCP Manager<br/>:8092"]
+      ORCH["Orchestrator<br/>:8093"]
+      CONF["Conformance kit"]
+    end
+
+    subgraph Runtime["Managed environments"]
+      AG["Agent instances"]
+      MOD["Approved models"]
+      TOOLS["Authorized tools"]
+    end
+
+    S445 --> REG
+    S444 --> ROLL
+    S444 --> MA
+    S443 --> ORCH
+    S443 --> CONF
+    S444 --> CONF
+    S445 --> CONF
+    REG <--> ORCH
+    ROLL --> AG
+    MA --> AG
+    TOOL --> TOOLS
+    ORCH --> AG
+    AG --> MOD
+    AG --> TOOLS
+```
+
+A conceptual view of responsibilities, not a mandatory deployment topology. Services may be run together or integrated into a larger platform, provided the contracts and controls are preserved.
+
 ## Reference management services
 
 <div class="grid cards" markdown>
@@ -63,12 +115,8 @@ local run defaults.
 
 </div>
 
-## How the pieces fit
+## Next steps
 
-The [reference architecture](specs/triad.md#reference-architecture) shows how the standards, the
-management services, and the managed runtime environments relate conceptually.
-
-## Documentation
-
-[agent-standard-docs](https://github.com/Agentic-Operation/agent-standard-docs) is the canonical
-home of the communication pack — see the [docs hub](docs-hub.md).
+- See the full reference architecture and triad join points on the [agent triad](specs/triad.md) page.
+- Start from a persona path on the [homepage](../) if you are evaluating, authoring, operating or integrating.
+- Canonical communication pack and worked examples live in [agent-standard-docs](https://github.com/Agentic-Operation/agent-standard-docs) (linked from the [docs hub](docs-hub.md)).
