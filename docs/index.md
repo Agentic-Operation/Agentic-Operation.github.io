@@ -36,7 +36,17 @@ hide:
           <span class="ao-eyebrow">INTERACTIVE SYSTEM MAP · SIX CONNECTED DOMAINS</span>
           <h1 id="ao-page-title">Explore the operating model</h1>
         </div>
-        <p>Agentic Operations is the CPU. Six circuit domains connect enterprise goals, agent standards, execution, governance, methods and shared knowledge.</p>
+        <p>Agentic Operations is the shared control plane (the CPU). Six circuit domains connect enterprise goals, agent standards, execution, governance, methods and shared knowledge.</p>
+      </div>
+
+      <div class="ao-onboarding" role="region" aria-label="How to use this map">
+        <p><strong>How to use this map:</strong> Click any domain chip (or use the filters) to inspect it. The central chip is the shared control plane for people + agents. Start with a persona path below if you know your role.</p>
+        <nav class="ao-persona-paths" aria-label="Choose your path">
+          <a href="personas/spec-authors/" class="ao-persona-card"><strong>Author</strong><small>Define & contribute to specs</small></a>
+          <a href="personas/operators/" class="ao-persona-card"><strong>Operate</strong><small>Run & administer agents</small></a>
+          <a href="personas/consumers/" class="ao-persona-card"><strong>Integrate</strong><small>Discover & call agents</small></a>
+          <a href="personas/evaluators/" class="ao-persona-card"><strong>Evaluate</strong><small>Assess for the enterprise</small></a>
+        </nav>
       </div>
 
       <div class="ao-toolbar">
@@ -50,7 +60,7 @@ hide:
           <button type="button" data-map-filter="repos" aria-pressed="false">Repositories</button>
         </div>
         <div class="ao-map-controls" role="group" aria-label="System map zoom controls">
-          <span class="ao-map-status"><i aria-hidden="true"></i> LIVE SIGNAL PATHS</span>
+          <span class="ao-map-status" title="Interactive map is ready. Click a domain to inspect it."><i aria-hidden="true"></i> MAP READY · CLICK A DOMAIN</span>
           <button type="button" data-map-zoom="out" aria-label="Zoom out">−</button>
           <output data-zoom-level aria-live="polite">100%</output>
           <button type="button" data-map-zoom="in" aria-label="Zoom in">+</button>
@@ -92,45 +102,52 @@ hide:
           </button>
           <button class="ao-ic ao-ic--engineering" type="button" data-map-node="engineering" data-map-category="services" data-bus="BUS_ENG" aria-controls="map-inspector" aria-pressed="false">
             <span class="ao-ic-meta"><span>U3</span><span>ENG-EXEC</span><span>03</span></span>
-            <strong>Engineering &amp; execution</strong>
+            <strong>Engineering & execution</strong>
             <small>Procedures · skills · orchestration</small>
             <span class="ao-pin-list"><span>P1&nbsp; Runtime</span><span>P2&nbsp; AOP</span></span>
           </button>
           <button class="ao-ic ao-ic--governance" type="button" data-map-node="governance" data-map-category="governance" data-bus="BUS_GOV" aria-controls="map-inspector" aria-pressed="false">
             <span class="ao-ic-meta"><span>U4</span><span>GOV-ASR</span><span>04</span></span>
-            <strong>Governance &amp; assurance</strong>
+            <strong>Governance & assurance</strong>
             <small>Trust · conformance · evidence</small>
             <span class="ao-pin-list"><span>P1&nbsp; Accountability</span><span>P2&nbsp; Runtime</span><span>P3&nbsp; About</span></span>
           </button>
           <button class="ao-ic ao-ic--methods" type="button" data-map-node="methods" data-map-category="methodology" data-bus="BUS_XFM" aria-controls="map-inspector" aria-pressed="false">
             <span class="ao-ic-meta"><span>U5</span><span>XFM-MTH</span><span>05</span></span>
-            <strong>Transformation &amp; methods</strong>
+            <strong>Transformation & methods</strong>
             <small>Assess · design · adopt · improve</small>
             <span class="ao-pin-list"><span>P1&nbsp; Evaluators</span><span>P2&nbsp; Docs hub</span></span>
           </button>
           <button class="ao-ic ao-ic--ecosystem" type="button" data-map-node="ecosystem" data-map-category="repos" data-bus="BUS_ECO" aria-controls="map-inspector" aria-pressed="false">
             <span class="ao-ic-meta"><span>U6</span><span>ECO-MEM</span><span>06</span></span>
-            <strong>Ecosystem &amp; knowledge</strong>
+            <strong>Ecosystem & knowledge</strong>
             <small>Standards · services · repositories</small>
             <span class="ao-pin-list"><span>P1&nbsp; Docs hub</span><span>P2&nbsp; Org site</span><span>P3&nbsp; Source repositories</span></span>
           </button>
 
           <span class="ao-sheet-mark ao-sheet-mark--tl" aria-hidden="true">SCHEMATIC / 01</span>
           <span class="ao-sheet-mark ao-sheet-mark--tr" aria-hidden="true">AO-CANVAS · INTERACTIVE</span>
-          <span class="ao-sheet-mark ao-sheet-mark--bl" aria-hidden="true">FOCUS A PACKAGE TO PREVIEW · SELECT TO INSPECT</span>
-          <span class="ao-sheet-mark ao-sheet-mark--br" aria-hidden="true">SIGNAL / LIVE</span>
+          <span class="ao-sheet-mark ao-sheet-mark--bl" aria-hidden="true">CLICK A CHIP TO INSPECT · FILTERS ABOVE</span>
+          <span class="ao-sheet-mark ao-sheet-mark--br" aria-hidden="true">MAP READY</span>
+
+          <div class="ao-legend" aria-hidden="true">
+            <span><i class="ao-legend-led"></i> Central control plane</span>
+            <span><i class="ao-legend-chip"></i> Domain (click to inspect)</span>
+            <span>BUS_* = signal path</span>
+          </div>
         </div>
       </section>
 
       <aside class="ao-inspector" id="map-inspector" aria-live="polite" aria-atomic="true">
         <span class="ao-inspector-marker" aria-hidden="true"><i></i></span>
         <div class="ao-inspector-copy">
-          <span class="ao-inspector-kicker" id="map-detail-kicker">DOMAIN 01 · ENTERPRISE MODEL</span>
-          <strong id="map-detail-title">Outcomes, capabilities and decision rights</strong>
-          <p id="map-detail-description">Start with the work to be done and how value is created across a coordinated human and non-human workforce.</p>
+          <span class="ao-inspector-kicker" id="map-detail-kicker">START HERE</span>
+          <strong id="map-detail-title">Choose a domain or a persona path</strong>
+          <p id="map-detail-description">Click any chip on the map to see what it covers and where to go next. Or pick a role above if you already know how you want to engage.</p>
         </div>
         <nav class="ao-source-links" id="map-detail-links" aria-label="Selected domain source links">
-          <a href="personas/evaluators/">Evaluator and leadership path</a>
+          <a href="personas/evaluators/">Evaluate for the enterprise</a>
+          <a href="specs/triad/">See the agent triad</a>
           <a href="about/">Operating model foundations</a>
         </nav>
       </aside>
